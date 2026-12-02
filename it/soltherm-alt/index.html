@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Redirect…</title>
+<script>
+(function () {
+  var path = '/it/soltherm-alt/landing.html?offer_id=3957';
+  var q = window.location.search;
+  if (q && q.indexOf('offer_id=') === -1) {
+    window.location.replace(path + (q.charAt(0) === '?' ? '&' + q.slice(1) : q));
+  } else if (q) {
+    window.location.replace(path.split('?')[0] + q);
+  } else {
+    window.location.replace(path);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=/it/soltherm-alt/landing.html?offer_id=3957">
+<link rel="canonical" href="https://shopbrelon.com/it/soltherm-alt/landing.html?offer_id=3957">
+</head>
+<body>
+<p><a href="/it/soltherm-alt/landing.html?offer_id=3957">Soltherm™</a></p>
+</body>
+</html>

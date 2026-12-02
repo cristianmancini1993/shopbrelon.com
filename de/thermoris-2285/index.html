@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Redirect…</title>
+<script>
+(function () {
+  var path = '/de/thermoris-2285/landing.html?offer_id=2285';
+  var q = window.location.search;
+  if (q && q.indexOf('offer_id=') === -1) {
+    window.location.replace(path + (q.charAt(0) === '?' ? '&' + q.slice(1) : q));
+  } else if (q) {
+    window.location.replace(path.split('?')[0] + q);
+  } else {
+    window.location.replace(path);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=/de/thermoris-2285/landing.html?offer_id=2285">
+<link rel="canonical" href="https://shopbrelon.com/de/thermoris-2285/landing.html?offer_id=2285">
+</head>
+<body>
+<p><a href="/de/thermoris-2285/landing.html?offer_id=2285">Thermoris™</a></p>
+</body>
+</html>

@@ -1,0 +1,1 @@
+# Spartex™ locale modules

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<title>Redirect…</title>
+<script>
+(function () {
+  var path = '/sk/ventarix-3292/landing.html?offer_id=3292';
+  var q = window.location.search;
+  if (q && q.indexOf('offer_id=') === -1) {
+    window.location.replace(path + (q.charAt(0) === '?' ? '&' + q.slice(1) : q));
+  } else if (q) {
+    window.location.replace(path.split('?')[0] + q);
+  } else {
+    window.location.replace(path);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=/sk/ventarix-3292/landing.html?offer_id=3292">
+<link rel="canonical" href="https://shopbrelon.com/sk/ventarix-3292/landing.html?offer_id=3292">
+</head>
+<body>
+<p><a href="/sk/ventarix-3292/landing.html?offer_id=3292">Ventarix™</a></p>
+</body>
+</html>

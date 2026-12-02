@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Redirect…</title>
+<script>
+(function () {
+  var path = '/hu/autronix-1919/landing.html?offer_id=1919';
+  var q = window.location.search;
+  if (q && q.indexOf('offer_id=') === -1) {
+    window.location.replace(path + (q.charAt(0) === '?' ? '&' + q.slice(1) : q));
+  } else if (q) {
+    window.location.replace(path.split('?')[0] + q);
+  } else {
+    window.location.replace(path);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=/hu/autronix-1919/landing.html?offer_id=1919">
+<link rel="canonical" href="https://shopbrelon.com/hu/autronix-1919/landing.html?offer_id=1919">
+</head>
+<body>
+<p><a href="/hu/autronix-1919/landing.html?offer_id=1919">Autronix™</a></p>
+</body>
+</html>

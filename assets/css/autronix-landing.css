@@ -1,0 +1,102 @@
+/* Adricenetwork COD form — match Italian cod-form card (name, phone, address) */
+body.product-autronix .order-card .order-form.cod-form .field {
+  display: none;
+}
+body.product-autronix .order-card .order-form button.cta-btn {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+
+/* Autronix™ — mobile-only hero typography overrides */
+@media (max-width: 959px) {
+  body.product-autronix .hero .hero-copy .choose-title,
+  body.product-autronix .hero .hero-copy h1.choose-title {
+    font-size: 27px;
+  }
+  body.product-autronix .hero .hero-copy .hero-lead,
+  body.product-autronix .hero .hero-copy .hero-desc,
+  body.product-autronix .hero .hero-copy .hero-kit,
+  body.product-autronix .hero .hero-copy .hero-kit span {
+    font-size: 16px;
+  }
+}
+
+/* Mobile — kit, compare, reviews aligned to product photo width (hero / why-img) */
+@media (max-width: 959px) {
+  body.product-autronix {
+  --autronix-mobile-wrap-pad: 16px;
+  --autronix-mobile-img-inset: 8px;
+  --autronix-mobile-img-bleed: calc(var(--autronix-mobile-wrap-pad) - var(--autronix-mobile-img-inset));
+  }
+
+  body.product-autronix .why-block .why-img {
+    overflow: visible;
+    background: transparent;
+    padding: 0;
+  }
+
+  body.product-autronix .hero-image.hero-image-mobile-only img,
+  body.product-autronix .why-block .why-img img,
+  body.product-autronix .kit-section .kit-box > img,
+  body.product-autronix .testimonials .testimonial .t-photo {
+    width: calc(100% + 2 * var(--autronix-mobile-img-bleed));
+    max-width: none;
+    margin-left: calc(-1 * var(--autronix-mobile-img-bleed));
+    margin-right: calc(-1 * var(--autronix-mobile-img-bleed));
+    box-sizing: border-box;
+    display: block;
+    border-radius: var(--radius-lg);
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  body.product-autronix section.compare.wrap > table {
+    width: calc(100% + 2 * var(--autronix-mobile-img-bleed));
+    max-width: none;
+    margin-left: calc(-1 * var(--autronix-mobile-img-bleed));
+    margin-right: calc(-1 * var(--autronix-mobile-img-bleed));
+    box-sizing: border-box;
+  }
+
+  body.product-autronix .kit-section .kit-box {
+    overflow: visible;
+    border: none;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  body.product-autronix .kit-section .kit-box .kit-content {
+    width: calc(100% + 2 * var(--autronix-mobile-img-bleed));
+    max-width: none;
+    margin-left: calc(-1 * var(--autronix-mobile-img-bleed));
+    margin-right: calc(-1 * var(--autronix-mobile-img-bleed));
+    box-sizing: border-box;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    background: #fff;
+  }
+
+  body.product-autronix .testimonials .testimonial {
+    overflow: visible;
+    border: none;
+    background: transparent;
+  }
+
+  body.product-autronix .testimonials .testimonial .t-photo {
+    margin-bottom: 12px;
+  }
+
+  body.product-autronix .testimonials .testimonial .t-body {
+    width: calc(100% + 2 * var(--autronix-mobile-img-bleed));
+    max-width: none;
+    margin-left: calc(-1 * var(--autronix-mobile-img-bleed));
+    margin-right: calc(-1 * var(--autronix-mobile-img-bleed));
+    box-sizing: border-box;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: #fff;
+  }
+}

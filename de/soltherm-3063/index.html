@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Redirect…</title>
+<script>
+(function () {
+  var path = '/de/soltherm-3063/landing.html?offer_id=3063';
+  var q = window.location.search;
+  if (q && q.indexOf('offer_id=') === -1) {
+    window.location.replace(path + (q.charAt(0) === '?' ? '&' + q.slice(1) : q));
+  } else if (q) {
+    window.location.replace(path.split('?')[0] + q);
+  } else {
+    window.location.replace(path);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=/de/soltherm-3063/landing.html?offer_id=3063">
+<link rel="canonical" href="https://shopbrelon.com/de/soltherm-3063/landing.html?offer_id=3063">
+</head>
+<body>
+<p><a href="/de/soltherm-3063/landing.html?offer_id=3063">Soltherm™</a></p>
+</body>
+</html>

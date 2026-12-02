@@ -1,0 +1,59 @@
+/* Soltherm™ — hero typography overrides (mobile only; desktop unchanged) */
+@media (max-width: 959px) {
+  body.soltherm-landing .hero .hero-copy .choose-title,
+  body.soltherm-landing .hero .hero-copy h1.choose-title {
+    font-size: 27px;
+  }
+  body.soltherm-landing .hero .hero-copy .hero-lead,
+  body.soltherm-landing .hero .hero-copy .hero-desc,
+  body.soltherm-landing .hero .hero-copy .hero-kit,
+  body.soltherm-landing .hero .hero-copy .hero-kit span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  body.soltherm-landing .hero .hero-copy .choose-title,
+  body.soltherm-landing .hero .hero-copy h1.choose-title {
+    font-size: 27px;
+  }
+  body.soltherm-landing .hero .hero-copy .hero-lead,
+  body.soltherm-landing .hero .hero-copy .hero-desc,
+  body.soltherm-landing .hero .hero-copy .hero-kit,
+  body.soltherm-landing .hero .hero-copy .hero-kit span {
+    font-size: 16px;
+  }
+}
+
+/* Soltherm™ — mobile: фото й рамки впритул до краю з невеликим відступом (8px) */
+@media (max-width: 959px) {
+  body.soltherm-landing {
+    --soltherm-edge: 8px;
+  }
+  body.soltherm-landing section.hero.wrap,
+  body.soltherm-landing section.why-block.wrap,
+  body.soltherm-landing section.kit-section.wrap,
+  body.soltherm-landing section.compare.wrap,
+  body.soltherm-landing .testimonials > .wrap {
+    padding-left: var(--soltherm-edge);
+    padding-right: var(--soltherm-edge);
+    box-sizing: border-box;
+  }
+  body.soltherm-landing .hero-image,
+  body.soltherm-landing .why-img,
+  body.soltherm-landing .kit-box,
+  body.soltherm-landing section.compare.wrap > table,
+  body.soltherm-landing .testimonial,
+  body.soltherm-landing .testimonial .t-photo {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+  }
+  body.soltherm-landing .why-grid,
+  body.soltherm-landing .t-grid {
+    width: 100%;
+    max-width: 100%;
+  }
+}

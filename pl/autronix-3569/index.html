@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Redirect…</title>
+<script>
+(function () {
+  var path = '/pl/autronix-3569/landing.html?offer_id=3569';
+  var q = window.location.search;
+  if (q && q.indexOf('offer_id=') === -1) {
+    window.location.replace(path + (q.charAt(0) === '?' ? '&' + q.slice(1) : q));
+  } else if (q) {
+    window.location.replace(path.split('?')[0] + q);
+  } else {
+    window.location.replace(path);
+  }
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=/pl/autronix-3569/landing.html?offer_id=3569">
+<link rel="canonical" href="https://shopbrelon.com/pl/autronix-3569/landing.html?offer_id=3569">
+</head>
+<body>
+<p><a href="/pl/autronix-3569/landing.html?offer_id=3569">Autronix™</a></p>
+</body>
+</html>

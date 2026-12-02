@@ -1,0 +1,59 @@
+/* Spartex™ — hero typography overrides (mobile only; desktop unchanged) */
+@media (max-width: 959px) {
+  body.spartex-landing .hero .hero-copy .choose-title,
+  body.spartex-landing .hero .hero-copy h1.choose-title {
+    font-size: 27px;
+  }
+  body.spartex-landing .hero .hero-copy .hero-lead,
+  body.spartex-landing .hero .hero-copy .hero-desc,
+  body.spartex-landing .hero .hero-copy .hero-kit,
+  body.spartex-landing .hero .hero-copy .hero-kit span {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  body.spartex-landing .hero .hero-copy .choose-title,
+  body.spartex-landing .hero .hero-copy h1.choose-title {
+    font-size: 27px;
+  }
+  body.spartex-landing .hero .hero-copy .hero-lead,
+  body.spartex-landing .hero .hero-copy .hero-desc,
+  body.spartex-landing .hero .hero-copy .hero-kit,
+  body.spartex-landing .hero .hero-copy .hero-kit span {
+    font-size: 16px;
+  }
+}
+
+/* Spartex™ — mobile: узгоджена ширина фото й «вмістових» рамок (8px від краю екрана) */
+@media (max-width: 959px) {
+  body.spartex-landing {
+    --spartex-edge: 8px;
+  }
+  body.spartex-landing section.hero.wrap,
+  body.spartex-landing section.why-block.wrap,
+  body.spartex-landing section.kit-section.wrap,
+  body.spartex-landing section.compare.wrap,
+  body.spartex-landing .testimonials > .wrap {
+    padding-left: var(--spartex-edge);
+    padding-right: var(--spartex-edge);
+    box-sizing: border-box;
+  }
+  body.spartex-landing .hero-image,
+  body.spartex-landing .why-img,
+  body.spartex-landing .kit-box,
+  body.spartex-landing section.compare.wrap > table,
+  body.spartex-landing .testimonial,
+  body.spartex-landing .testimonial .t-photo {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+  }
+  body.spartex-landing .why-grid,
+  body.spartex-landing .t-grid {
+    width: 100%;
+    max-width: 100%;
+  }
+}
