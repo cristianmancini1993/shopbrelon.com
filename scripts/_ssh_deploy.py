@@ -26,7 +26,7 @@ client.connect(
 cmd = (
     f"cd {REPO} && DEPLOY_REPO_PATH={REPO} bash scripts/server-deploy.sh "
     f"&& git log -1 --oneline "
-    f"&& grep -o 'BIZZER LLC' index.html | head -1"
+    f"&& grep -o 'The Media Scalers LTD' index.html | head -1"
 )
 stdin, stdout, stderr = client.exec_command(cmd, timeout=300)
 out = stdout.read().decode("utf-8", "replace")
@@ -40,6 +40,6 @@ if err.strip():
     print(err.strip(), file=sys.stderr)
 if code != 0:
     raise SystemExit(f"deploy failed (exit {code})")
-if "BIZZER LLC" not in out:
+if "The Media Scalers LTD" not in out:
     raise SystemExit("deploy ran but company name not found in index.html")
 print("DEPLOY_OK")

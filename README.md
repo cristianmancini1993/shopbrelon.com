@@ -7,7 +7,7 @@ Static HTML/CSS/JS multi-geo e-commerce site for Cash On Delivery campaigns (Met
 ## Quick facts
 
 - **Domain**: shopbrelon.com
-- **Company**: BIZZER LLC — 16192 Coastal Hwy, Lewes, DE 19958-3608, Estados Unidos
+- **Company**: The Media Scalers LTD — Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus
 - **Contact email**: info@shopbrelon.com (auto-derived from domain)
 - **First product**: HyperTrimmer™ 3000 (slug: `hypertrimmer`) — battery-powered grass trimmer
 - **Geos active**: 18 (it, es, fr, de, pt, gr, bg, ro, cz, pl, ee, lv, lt, hr, hu, si, sk, en)
@@ -143,6 +143,6 @@ Then add the product card to each `[geo]/index.html` and the URLs to `sitemap.xm
 
 ## License & ownership
 
-© 2026 BIZZER LLC — All rights reserved.
+© 2026 The Media Scalers LTD — All rights reserved.
 
 Generated with the Landing Factory multi-geo static template.

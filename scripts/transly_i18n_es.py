@@ -129,7 +129,7 @@ ES = {
         ("🔒 Is my data safe?", "🔒 ¿Mis datos están seguros?"),
         ("Absolutely. Protecting your personal data is one of our priorities. All data is processed with SSL encryption and in full compliance with GDPR.", "Por supuesto. Proteger tus datos personales es una de nuestras prioridades. Todos los datos se tratan con cifrado SSL y en pleno cumplimiento del RGPD."),
         ("Useful everyday products, delivery in 24–48 hours with cash on delivery.", "Productos útiles para el día a día, entrega en 24–48 horas con pago contra reembolso."),
-        ("United States", "Estados Unidos"),
+        ("United States", "Chipre"),
         ("— All rights reserved.", "— Todos los derechos reservados."),
         ('<h4 class="site-footer__heading">Information</h4>', '<h4 class="site-footer__heading">Información</h4>'),
         ('<h4 class="site-footer__heading">Contact</h4>', '<h4 class="site-footer__heading">Contacto</h4>'),

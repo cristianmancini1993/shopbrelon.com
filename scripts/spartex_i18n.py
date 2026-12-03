@@ -275,9 +275,9 @@ def build_landing_map(geo: str, L: dict) -> dict[str, str]:
     rows["198 €"] = fmt_was(campaign["price"], campaign["currency"])
     rows["99 €"] = fmt_now(campaign["price"], campaign["currency"])
 
-    country = FOOTER_COUNTRY.get(fl, "United States")
-    rows["16192 Coastal Hwy, Lewes, DE 19958-3608, Stati Uniti"] = (
-        f"16192 Coastal Hwy, Lewes, DE 19958-3608, {country}"
+    country = FOOTER_COUNTRY.get(fl, "Cyprus")
+    rows["Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus"] = (
+        f"Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus"
     )
 
     return rows
@@ -291,9 +291,9 @@ _TY_FOOTER_FIXES = {
     "https://gadgetpickbay.com/": "https://shopbrelon.com/",
     "info@gadgetpickbay.com": "info@shopbrelon.com",
     'aria-label="gadgetpickbay.com home"': 'aria-label="shopbrelon.com home"',
-    "<strong>WHATECH MOBILE CO., LIMITED</strong>": "<strong>BIZZER LLC</strong>",
-    "Room 505, 5th floor, Beverley Commercial Centre, 87–105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong": "16192 Coastal Hwy, Lewes, DE 19958-3608, Stati Uniti",
-    "© <span data-year>2026</span> <strong>WHATECH MOBILE CO., LIMITED</strong>": "© <span data-year>2026</span> <strong>BIZZER LLC</strong>",
+    "<strong>WHATECH MOBILE CO., LIMITED</strong>": "<strong>The Media Scalers LTD</strong>",
+    "Room 505, 5th floor, Beverley Commercial Centre, 87–105 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong": "Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus",
+    "© <span data-year>2026</span> <strong>WHATECH MOBILE CO., LIMITED</strong>": "© <span data-year>2026</span> <strong>The Media Scalers LTD</strong>",
     '<span class="site-logo__text-primary">gadgetpickbay</span><span class="site-logo__text-accent">.com</span>': '<span class="site-logo__text-primary">shopgadget</span><span class="site-logo__text-accent">grid</span>',
     "Politica di spedizione": "Politica di Spedizione",
     "Politica di reso": "Politica di Rimborso",
@@ -304,10 +304,10 @@ def get_ty_replacements(geo: str, ty: dict[str, str]) -> list[tuple[str, str]]:
     fl = _footer_lang(geo)
     nav = FOOTER_LABELS[fl]
     about, contact, privacy, terms, cookie, ship, refund = nav[:7]
-    country = FOOTER_COUNTRY.get(fl, "United States")
+    country = FOOTER_COUNTRY.get(fl, "Cyprus")
     extra = {
         **_TY_FOOTER_FIXES,
-        "16192 Coastal Hwy, Lewes, DE 19958-3608, Stati Uniti": f"16192 Coastal Hwy, Lewes, DE 19958-3608, {country}",
+        "Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus": f"Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus",
         f"https://shopbrelon.com/it/": f"https://shopbrelon.com/{fl}/",
         '<li><a href="https://gadgetpickbay.com/it/about-us.html">Chi siamo</a></li>': f'<li><a href="https://shopbrelon.com/{fl}/about-us.html">{about}</a></li>',
         '<li><a href="https://gadgetpickbay.com/it/contact-us.html">Contattaci</a></li>': f'<li><a href="https://shopbrelon.com/{fl}/contact-us.html">{contact}</a></li>',

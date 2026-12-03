@@ -4,17 +4,24 @@
 from __future__ import annotations
 
 FOOTER_COUNTRY: dict[str, str] = {
-    "ro": "Statele Unite",
-    "es": "Estados Unidos",
-    "de": "Vereinigte Staaten",
-    "pl": "Stany Zjednoczone",
-    "hu": "Egyesült Államok",
-    "sk": "Spojené štáty",
-    "sl": "Združene države Amerike",
-    "hr": "Sjedinjene Američke Države",
-    "pt": "Estados Unidos",
-    "cs": "Spojené státy",
-    "lv": "Amerikas Savienotās Valstis",
+    "ro": "Cipru",
+    "es": "Chipre",
+    "de": "Zypern",
+    "pl": "Cypr",
+    "hu": "Ciprus",
+    "sk": "Cyprus",
+    "sl": "Ciper",
+    "hr": "Cipar",
+    "pt": "Chipre",
+    "cs": "Kypr",
+    "lv": "Kipra",
+    "it": "Cipro",
+    "en": "Cyprus",
+    "fr": "Chypre",
+    "bg": "Кипър",
+    "gr": "Κύπρος",
+    "lt": "Kipras",
+    "ee": "Küpros",
 }
 
 FOOTER_LABELS: dict[str, tuple[str, ...]] = {

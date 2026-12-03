@@ -406,6 +406,7 @@ window.SITE_CONFIG = {{
           <span class="site-logo__text"><span class="site-logo__text-primary">shopbrelon</span><span class="site-logo__text-accent">.com</span></span>
         </a>
         <p class="site-footer__blurb">{t['footer_blurb']}</p>
+        <p class="site-footer__blurb">Some images on this site were created or edited with AI and are for illustration only. They may not accurately reflect the product's appearance, dimensions, colors, features, or performance.</p>
       </div>
       <div>
         <h4 class="site-footer__heading">{t['footer_info']}</h4>
@@ -422,16 +423,16 @@ window.SITE_CONFIG = {{
       <div>
         <h4 class="site-footer__heading">{t['footer_contact']}</h4>
         <ul class="site-footer__list">
-          <li><strong>BIZZER LLC</strong></li>
-          <li>16192 Coastal Hwy</li>
-          <li>Lewes, DE 19958-3608</li>
-          <li>Estados Unidos</li>
+          <li><strong>The Media Scalers LTD</strong></li>
+          <li>Agiou Andreou, 3, Pallouriotissa</li>
+          <li>Lefkosia 1040</li>
+          <li>Cyprus</li>
           <li><a href="mailto:info@shopbrelon.com">info@shopbrelon.com</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      © <span data-year>2026</span> <strong>BIZZER LLC</strong> — {t['footer_rights']}
+      © <span data-year>2026</span> <strong>The Media Scalers LTD</strong> — {t['footer_rights']}
       <a href="/">shopbrelon.com</a>
     </div>
   </div>
@@ -592,7 +593,8 @@ window.addEventListener('load', function () {{
       <a href="/" class="site-logo">
         <span class="site-logo__text" style="display:inline"><span class="site-logo__text-primary">shopbrelon</span><span class="site-logo__text-accent">.com</span></span>
       </a>
-    </div>
+    
+        <p class="site-footer__blurb">Some images on this site were created or edited with AI and are for illustration only. They may not accurately reflect the product's appearance, dimensions, colors, features, or performance.</p></div>
     <div>
       <h4 class="site-footer__heading">{t['footer_info']}</h4>
       <ul class="site-footer__list">
@@ -608,13 +610,13 @@ window.addEventListener('load', function () {{
     <div>
       <h4 class="site-footer__heading">{t['footer_contact']}</h4>
       <ul class="site-footer__list">
-        <li><strong>BIZZER LLC</strong></li>
-        <li>16192 Coastal Hwy, Lewes, DE 19958-3608, Estados Unidos</li>
+        <li><strong>The Media Scalers LTD</strong></li>
+        <li>Agiou Andreou, 3, Pallouriotissa, Lefkosia 1040, Cyprus</li>
         <li><a href="mailto:info@shopbrelon.com">info@shopbrelon.com</a></li>
       </ul>
     </div>
   </div>
-  <div class="site-footer__bottom">© <span data-year>2026</span> <strong>BIZZER LLC</strong> — {t['footer_rights']} <a href="/">shopbrelon.com</a></div>
+  <div class="site-footer__bottom">© <span data-year>2026</span> <strong>The Media Scalers LTD</strong> — {t['footer_rights']} <a href="/">shopbrelon.com</a></div>
 </div></footer>
 
 <!-- Event snippet for CONVERSIONI - ACC 1087 - MARYNA conversion page -->

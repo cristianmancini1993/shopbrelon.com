@@ -73,10 +73,10 @@ def adapt_html(html: str, geo: str, offer_id: str, price_num: float, currency: s
     html = html.replace("WOODRIX", "TREVIX")
     html = html.replace("woodrix", "trevix")
     html = html.replace("AW-18341242157", "AW-18369062499")
-    html = html.replace("Netmart LLC", "BIZZER LLC")
+    html = html.replace("Netmart LLC", "The Media Scalers LTD")
     html = html.replace("info@konadevices.com", "info@shopbrelon.com")
-    html = html.replace("United States", "Estados Unidos")
-    html = html.replace("County of Sussex 16192 Coastal Hwy", "16192 Coastal Hwy")
+    html = html.replace("United States", "Cyprus")
+    html = html.replace("County of Sussex Agiou Andreou, 3, Pallouriotissa", "Agiou Andreou, 3, Pallouriotissa")
 
     html = re.sub(r"woodrix-\d+", slug, html)
     html = re.sub(r"trevix-\d+", slug, html)

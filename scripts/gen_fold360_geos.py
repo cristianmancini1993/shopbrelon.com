@@ -784,10 +784,10 @@ def footer_html(geo: str, g: dict) -> str:
       <div>
         <h4 class="site-footer__heading">{g["footer_contact"]}</h4>
         <ul class="site-footer__list">
-          <li><strong>BIZZER LLC</strong></li>
-          <li>16192 Coastal Hwy</li>
-          <li>Lewes, DE 19958-3608</li>
-          <li>Estados Unidos</li>
+          <li><strong>The Media Scalers LTD</strong></li>
+          <li>Agiou Andreou, 3, Pallouriotissa</li>
+          <li>Lefkosia 1040</li>
+          <li>Cyprus</li>
           <li><a href="mailto:info@shopbrelon.com">info@shopbrelon.com</a></li>
         </ul>
       </div>'''

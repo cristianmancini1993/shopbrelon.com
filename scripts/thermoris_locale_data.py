@@ -8,10 +8,10 @@ from ventarix_locale_data import FOOTER_LABELS as _VX_LABELS
 
 FOOTER_COUNTRY: dict[str, str] = {
     **_VX_COUNTRY,
-    "el": "Ηνωμένες Πολιτείες",
-    "lt": "Jungtinės Valstijos",
-    "es": "EE. UU.",
-    "pt": "EUA",
+    "el": "Κύπρος",
+    "lt": "Kipras",
+    "es": "Chipre",
+    "pt": "Chipre",
 }
 
 FOOTER_LABELS: dict[str, tuple[str, ...]] = {
