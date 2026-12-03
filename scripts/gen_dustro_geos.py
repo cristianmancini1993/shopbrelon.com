@@ -162,6 +162,15 @@ def render_landing(offer_id: str, cfg: dict, t: dict, forms_mod) -> str:
     return f"""<!DOCTYPE html>
 <html lang="{cfg['lang']}">
 <head>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BRP4RBS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369062499"></script>
 <script>
@@ -482,6 +491,15 @@ def render_thank_you(offer_id: str, cfg: dict, t: dict) -> str:
     return f"""<!DOCTYPE html>
 <html lang="{cfg['lang']}">
 <head>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BRP4RBS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369062499"></script>
 <script>
