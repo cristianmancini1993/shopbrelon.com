@@ -563,7 +563,7 @@ window.addEventListener('load', function () {{
 
 <script>
   gtag('event', 'conversion', {{
-      'send_to': 'AW-18369062499/9FfVCL3IloEdEOPMhrdE',
+      'send_to': 'AW-18460426465/y8WRCJmyucQdEOGBz-JE',
       'value': {cpa}.0,
       'currency': 'EUR',
       'transaction_id': ''

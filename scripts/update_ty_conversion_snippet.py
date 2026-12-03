@@ -7,7 +7,9 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SEND_TO = "AW-18369062499/9FfVCL3IloEdEOPMhrdE"
+SEND_TO = "AW-18460426465/y8WRCJmyucQdEOGBz-JE"
+GOOGLE_ADS_ID = "AW-18460426465"
+LEGACY_GOOGLE_ADS_ID = "AW-18369062499"
 
 
 def _load_module(name: str, filename: str):
@@ -144,14 +146,14 @@ def format_cpa(value: float) -> str:
 
 
 def build_snippet(cpa: float) -> str:
-    value = "15.0"
+    value = format_cpa(15.0)
     return f"""
-<!-- Event snippet for CONVERSIONI - ACC 1087 - MARYNA conversion page -->
+<!-- Event snippet for CONVERSIONI ACC - 1217 - MARYNA conversion page -->
 <script>
   gtag('event', 'conversion', {{
       'send_to': '{SEND_TO}',
       'value': {value},
-      'currency': 'EUR',
+      'currency': 'USD',
       'transaction_id': ''
       // 'new_customer': true /* calculate dynamically, populate with true/false */,
   }});
@@ -159,9 +161,29 @@ def build_snippet(cpa: float) -> str:
 """
 
 
+def ensure_gtag_ads_account(text: str) -> str:
+    loader = f"https://www.googletagmanager.com/gtag/js?id={GOOGLE_ADS_ID}"
+    if loader not in text:
+        legacy_loader = f"https://www.googletagmanager.com/gtag/js?id={LEGACY_GOOGLE_ADS_ID}"
+        text = text.replace(
+            legacy_loader + '"></script>',
+            legacy_loader + '"></script>\n'
+            f'<script async src="{loader}"></script>',
+            1,
+        )
+    config_line = f"gtag('config', '{GOOGLE_ADS_ID}');"
+    if config_line not in text:
+        text = text.replace(
+            f"gtag('config', '{LEGACY_GOOGLE_ADS_ID}');",
+            f"gtag('config', '{LEGACY_GOOGLE_ADS_ID}');\n\n  {config_line}",
+            1,
+        )
+    return text
+
+
 def update_site_config(text: str, cpa: float) -> str:
-    value = "15.0"
-    text = text.replace("CONVERSION_CURRENCY: 'USD'", "CONVERSION_CURRENCY: 'EUR'")
+    value = format_cpa(15.0)
+    text = text.replace("CONVERSION_CURRENCY: 'EUR'", "CONVERSION_CURRENCY: 'USD'")
     text = re.sub(
         r"GOOGLE_ADS_CONVERSION_SEND_TO:\s*'[^']*'",
         f"GOOGLE_ADS_CONVERSION_SEND_TO: '{SEND_TO}'",
@@ -176,7 +198,21 @@ def update_thank_you(path: Path) -> float:
     cpa = cpa_for_path(path)
     text = path.read_text(encoding="utf-8")
     text = CONVERSION_SNIPPET_RE.sub("\n", text)
-    text = text.replace("AW-18369062499/Jh_TCPLf2fEcEN-V_JlE", SEND_TO)
+    for old_send in (
+        "AW-18369062499/Jh_TCPLf2fEcEN-V_JlE",
+        "AW-18369062499/9FfVCL3IloEdEOPMhrdE",
+        "AW-18369062499/oAeTCOrzo-gcEK3K5KlE",
+        SEND_TO,
+    ):
+        text = text.replace(old_send, "__SEND_TO_PLACEHOLDER__")
+    text = text.replace("__SEND_TO_PLACEHOLDER__", SEND_TO)
+    text = re.sub(
+        r"<!-- Event snippet for CONVERSIONI[^>]*-->",
+        "<!-- Event snippet for CONVERSIONI ACC - 1217 - MARYNA conversion page -->",
+        text,
+    )
+    text = text.replace("'currency': 'EUR'", "'currency': 'USD'")
+    text = ensure_gtag_ads_account(text)
     text = update_site_config(text, cpa)
 
     snippet = build_snippet(cpa)

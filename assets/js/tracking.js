@@ -6,7 +6,7 @@
 (function () {
   const C = window.SITE_CONFIG || {};
   const CLICK_ID_KEYS = ['gclid', 'gbraid', 'wbraid'];
-  const DEFAULT_GOOGLE_ADS_SEND_TO = 'AW-18369062499/9FfVCL3IloEdEOPMhrdE';
+  const DEFAULT_GOOGLE_ADS_SEND_TO = 'AW-18460426465/y8WRCJmyucQdEOGBz-JE';
   const CASHBOLT_SUBMIT_SESSION_KEY = 'df_cashbolt_submit';
 
   function getURLParam(name) {

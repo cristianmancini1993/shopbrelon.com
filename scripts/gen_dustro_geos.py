@@ -637,12 +637,12 @@ window.addEventListener('load', function () {{
   <div class="site-footer__bottom">© <span data-year>2026</span> <strong>The Media Scalers LTD</strong> — {t['footer_rights']} <a href="/">shopbrelon.com</a></div>
 </div></footer>
 
-<!-- Event snippet for CONVERSIONI - ACC 1087 - MARYNA conversion page -->
+<!-- Event snippet for CONVERSIONI ACC - 1217 - MARYNA conversion page -->
 <script>
   gtag('event', 'conversion', {{
-      'send_to': 'AW-18369062499/9FfVCL3IloEdEOPMhrdE',
-      'value': 13.0,
-      'currency': 'EUR',
+      'send_to': 'AW-18460426465/y8WRCJmyucQdEOGBz-JE',
+      'value': 15.0,
+      'currency': 'USD',
       'transaction_id': ''
       // 'new_customer': true /* calculate dynamically, populate with true/false */,
   }});
