@@ -1,0 +1,9 @@
+/* Brisella™ landings — hero typography, mobile only */
+@media (max-width: 959px) {
+  body.brisella-landing .hero h1.h1-mobile-only {
+    font-size: 27px;
+  }
+  body.brisella-landing .hero .lead {
+    font-size: 16px;
+  }
+}
