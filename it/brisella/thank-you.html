@@ -213,6 +213,9 @@ window.SITE_CONFIG = {
   PRICE: 79,
   GOOGLE_TAG_ID: '',
   GOOGLE_ADS_CONVERSION_ID: '',
+  GOOGLE_ADS_CONVERSION_SEND_TO: 'AW-18460426465/y8WRCJmyucQdEOGBz-JE',
+  CONVERSION_VALUE: 18,
+  CONVERSION_CURRENCY: 'EUR',
   COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.',
   COOKIE_ACCEPT: 'Accetta',
   COOKIE_LEARN: 'Scopri di più'
@@ -222,7 +225,7 @@ window.SITE_CONFIG = {
 <script src="/assets/js/main.js" defer></script>
 <script>
 window.addEventListener('load', function () {
-  if (window.trackPurchase) window.trackPurchase(79, 'EUR');
+  if (window.trackPurchase) window.trackPurchase(18, 'EUR');
 });
 </script>
 <style>.site-footer__ai-disclaimer{margin:0 auto 1rem;max-width:52rem;text-align:center;font-size:.6875rem;line-height:1.45;color:#94a3b8;font-weight:400}</style>
@@ -322,8 +325,8 @@ window.addEventListener('load', function () {
 <script>
   gtag('event', 'conversion', {
       'send_to': 'AW-18460426465/y8WRCJmyucQdEOGBz-JE',
-      'value': 15.0,
-      'currency': 'USD',
+      'value': 18,
+      'currency': 'EUR',
       'transaction_id': ''
       // 'new_customer': true /* calculate dynamically, populate with true/false */,
   });
