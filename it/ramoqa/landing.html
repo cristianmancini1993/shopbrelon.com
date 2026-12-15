@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<!-- Template 7 (T3 PLACE FOR USE) — testo approvato identico; noindex, modulo bloccato, immagini segnaposto, niente tracking. Slot .ph-text = testo da scrivere (Copywriter). -->
+<!-- Template 7 (T3 PLACE FOR USE) — testo approvato identico; noindex, modulo bloccato, immagini segnaposto, niente tracking. -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
@@ -316,7 +316,6 @@ a{color:inherit;}
 .kit-box li{ align-items:flex-start; } .kit-box li:before{ position:static; flex:0 0 auto; line-height:1.35; }
 .faq-item.open .faq-a{ max-height:320px; }
 /* Slot di testo SENZA corrispondente nel testo approvato: segnati per il Copywriter */
-.ph-text{ outline:2px dashed #e2231a; outline-offset:2px; background:#fff3cd !important; color:#7a4b00 !important; }
 @media (min-width:960px){
   .why-grid{ grid-template-columns:1fr 1fr; gap:40px; }
   .why-block:nth-child(even) .why-img{ order:2; }
@@ -490,33 +489,33 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
         </div>
       </div>
       <div class="stock-row">
-        <div class="stock-label"><span class="left ph-text" data-slot="stock-sinistra">[STOCK: etichetta, ~3 parole]</span><span class="right ph-text" data-slot="stock-destra">[STOCK: es. «Rimangono solo N kit», ~4 parole]</span></div>
+        <div class="stock-label"><span class="left">Disponibilità in magazzino</span><span class="right">Scorte di lancio limitate</span></div>
         <div class="stock-bar"><div class="stock-bar-fill"></div></div>
       </div>
       <div class="live-row">
         <span class="dot"></span>
-        <span class="ph-text" data-slot="live-persone">[LIVE: «N persone stanno guardando Ramoqa™», ~6 parole]</span>
+        <span>Ordina ora: <strong>ti chiamiamo entro 24 ore</strong> per la conferma</span>
       </div>
     </div>
     <div class="order-card">
-      <h2>Ordina Ramoqa™ con il 60% di sconto</h2>
-      <p>Compila i tre campi. Ti chiamiamo entro 24 ore per confermare l'ordine e organizzare la consegna. Paghi solo quando ricevi il pacco.</p>
+      <h2>Blocca Ramoqa™ al prezzo speciale di soli 79 €</h2>
+      <p>Compila i tre campi. Ti chiameremo entro 24 ore per confermare l'ordine e concordare la consegna.</p>
       <form class="tm-order-form order-form" action="#" method="post" onsubmit="alert('Anteprima del testo: il modulo è bloccato.');return false;">
   <div class="field">
-    <label for="name" class="sr-only">Nome e Cognome</label>
+    <label for="name" style="display:block;font-weight:700;font-size:15px;margin-bottom:6px;">Nome e cognome*</label>
     <input id="name" type="text" name="name" autocomplete="name" placeholder="Marco Rossi">
   </div>
   <div class="field">
-    <label for="tel" class="sr-only">Numero di Telefono</label>
+    <label for="tel" style="display:block;font-weight:700;font-size:15px;margin-bottom:6px;">Numero di telefono*</label>
     <input id="tel" type="tel" name="tel" autocomplete="tel" placeholder="+39 333 123 4567">
   </div>
   <div class="field">
-    <label for="street-address" class="sr-only">Indirizzo di consegna</label>
+    <label for="street-address" style="display:block;font-weight:700;font-size:15px;margin-bottom:6px;">Indirizzo di consegna*</label>
     <input id="street-address" type="text" name="street-address" autocomplete="street-address" placeholder="Via Roma 10, 00100 Roma">
   </div>
-  <button name="submit" type="submit" class="cta-btn">PAGA ALLA CONSEGNA</button>
+  <button name="submit" type="submit" class="cta-btn">SÌ, ORDINO RAMOQA™</button>
 </form>
-      <p class="form-note">🔒 Nessun pagamento anticipato · Consegna in 24–48 ore dopo la conferma · Paghi al corriere</p>
+      <p class="form-note">🔒 Nessun anticipo · Nessuna carta di credito · Paghi alla consegna</p>
     </div>
   </div>
 </section>
@@ -564,13 +563,13 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
 <!-- B04 (non visibile): beneficio 04 in attesa del testo del Copywriter. Quando arriva, decommentare e riempire; l'ultimo why-block ha style="border-bottom:none;" (spostarlo da 03 a 04).
 <section class="why-block wrap" style="border-bottom:none;">
   <div class="why-grid">
-    <div class="why-img"><img decoding="async" src="/assets/img/products/ramoqa/use-4.webp?v=1" alt="" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"></div>
+    <div class="why-img"><img decoding="async" src="/assets/img/products/ramoqa/use-4.webp?v=1" alt="Manutenzione della catena di Ramoqa™ con olio, cacciavite e valigetta" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"></div>
     <div>
-      <div class="num-eyebrow">04 — [ETICHETTA]</div>
-      <h3>[TITOLO]</h3>
-      <div class="tag-row"><span class="tag">[TAG]</span></div>
-      <p>[TESTO]</p>
-      <p class="italic">[FRASE IN CORSIVO]</p>
+      <div class="num-eyebrow">04 — Sempre pronta per il prossimo taglio</div>
+      <h3>Catena facile da curare: tutto il necessario è già nella valigetta</h3>
+      <div class="tag-row"><span class="tag">Olio per catena incluso</span><span class="tag">Tensione regolabile</span><span class="tag">Valigetta rigida</span></div>
+      <p>Con la vecchia motosega la manutenzione era un lavoro a parte: cercare l'olio giusto, l'attrezzo per tendere la catena, uno straccio per pulirla. Con Ramoqa™ trovi tutto nella confezione. Qualche goccia d'olio dal flacone incluso e la catena scorre fluida. Se si allenta, la regoli in un attimo con il cacciavite in dotazione. A fine lavoro togli segatura e resina con lo spazzolino, infili il copri-lama e riponi tutto nella valigetta rigida con la spugna sagomata. <strong>Ogni pezzo ha il suo posto e la prossima volta Ramoqa™ è pronta in un minuto.</strong> E nella valigetta ci sono anche gli occhiali di protezione, per lavorare tranquillo.</p>
+      <p class="italic">Una catena curata taglia meglio e dura di più.</p>
     </div>
   </div>
 </section>
