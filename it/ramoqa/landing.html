@@ -481,6 +481,21 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
     <div class="urgency-strip">
       <div class="countdown-row">
         <div class="countdown-label">⏰ PREZZO DI LANCIO: 79 € INVECE DI 197 € — RISPARMI 118 € FINCHÉ DURA LO STOCK PROMOZIONALE</div>
+        <div class="countdown-timer" id="countdownTimer">
+          <div class="box"><div class="num" id="cd-h">00</div><div class="lbl">Ore</div></div>
+          <div class="sep">:</div>
+          <div class="box"><div class="num" id="cd-m">14</div><div class="lbl">Min</div></div>
+          <div class="sep">:</div>
+          <div class="box"><div class="num" id="cd-s">59</div><div class="lbl">Sec</div></div>
+        </div>
+      </div>
+      <div class="stock-row">
+        <div class="stock-label"><span class="left ph-text" data-slot="stock-sinistra">[STOCK: etichetta, ~3 parole]</span><span class="right ph-text" data-slot="stock-destra">[STOCK: es. «Rimangono solo N kit», ~4 parole]</span></div>
+        <div class="stock-bar"><div class="stock-bar-fill"></div></div>
+      </div>
+      <div class="live-row">
+        <span class="dot"></span>
+        <span class="ph-text" data-slot="live-persone">[LIVE: «N persone stanno guardando Ramoqa™», ~6 parole]</span>
       </div>
     </div>
     <div class="order-card">
@@ -541,34 +556,26 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
       <div class="tag-row"><span class="tag">Uso con una mano</span><span class="tag">Impugnatura antiscivolo</span><span class="tag">ABS + metallo</span><span class="tag">Asta telescopica</span></div>
       <p>La motosega classica è pesante: dopo pochi minuti ti stanca braccia e schiena, e a chi non l'ha mai usata fa paura. Ramoqa™ è compatta e leggera: la tieni con una mano e l'impugnatura antiscivolo resta salda in ogni taglio. Corpo in ABS e metallo, compatto: entri tra i rami fitti, sotto la siepe e nei punti scomodi dove una motosega grande non passa. E quando il ramo è in alto, monti l'asta e resti con i piedi a terra. <strong>Facile da usare anche se non hai mai preso in mano una motosega.</strong></p>
       <p class="italic">Meno peso in mano, più controllo su ogni taglio.</p>
+      <a href="#order-form" class="cta-btn" style="margin-top:1rem;display:inline-flex;justify-content:center;">SÌ, VOGLIO RAMOQA™ →</a>
     </div>
   </div>
 </section>
 
-<!-- ===== PLACE FOR USE (template 7) — TESTI DA SCRIVERE: Copywriter ===== -->
-<section class="usecase wrap" id="place-for-use">
-    <div class="uc-head">
-      <span class="uc-kicker">⚡ Basta con scale e seghetti</span>
-      <p class="uc-punch">Il giardiniere arriva dopo settimane e ti presenta un conto salato. Da solo, col seghetto, perdi <strong>2 fine settimana</strong> sulla scala.</p>
-      <h2>Con Ramoqa™ <span class="hl">tagli dove serve</span></h2>
-      <p>Dal frutteto al camino: 1300 W, tronchi fino a 35 cm e asta fino a 5 metri, ovunque ti serva tagliare.</p>
+<!-- B04 (non visibile): beneficio 04 in attesa del testo del Copywriter. Quando arriva, decommentare e riempire; l'ultimo why-block ha style="border-bottom:none;" (spostarlo da 03 a 04).
+<section class="why-block wrap" style="border-bottom:none;">
+  <div class="why-grid">
+    <div class="why-img"><img decoding="async" src="/assets/img/products/ramoqa/use-4.webp?v=1" alt="" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"></div>
+    <div>
+      <div class="num-eyebrow">04 — [ETICHETTA]</div>
+      <h3>[TITOLO]</h3>
+      <div class="tag-row"><span class="tag">[TAG]</span></div>
+      <p>[TESTO]</p>
+      <p class="italic">[FRASE IN CORSIVO]</p>
     </div>
-    <div class="uc-grid">
-      <div class="uc-card">
-        <h3>Nel frutteto</h3>
-        <p>Monti l'asta telescopica e poti i rami più alti degli alberi da frutto fino a 5 metri, restando con i piedi a terra.</p>
-      </div>
-      <div class="uc-card">
-        <h3>In giardino</h3>
-        <p>Sistemi siepi e rami fitti con una mano, senza cavi tra i piedi: con 2 batterie da 24V lavori fino a 3 ore.</p>
-      </div>
-      <div class="uc-card">
-        <h3>Per la legna</h3>
-        <p>Tagli tronchi fino a 35 cm di diametro e prepari i ciocchi per il camino in pochi secondi, senza benzina.</p>
-      </div>
-    </div>
-    <a href="#order-form" class="cta-btn cta-inline">SÌ, VOGLIO RAMOQA™ →</a>
-  </section>
+  </div>
+</section>
+-->
+
 
 <section class="compare wrap">
   <div class="section-label">Confronto senza filtri</div>
@@ -615,7 +622,7 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
           <div class="stars">★★★★★</div>
           <h4>Leggera, la reggo con una mano</h4>
           <p>«La schiena non è più quella di una volta e la vecchia motosega a benzina dopo dieci minuti mi sfiniva. Ramoqa™ pesa poco: la reggo con una mano sul manico e con l'altra la accompagno. Quest'inverno ho ripulito il giardino da tutte le ramaglie e ho tagliato a raso i vecchi ceppi nel prato.»</p>
-          <div class="author-row"><img class="avatar" src="/assets/img/reviews/ramoqa/avatar-2.webp?v=2" alt="Marco Rinaldi" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"><div class="author">Marco Rinaldi, 56 anni</div></div>
+          <div class="author-row"><img class="avatar" src="/assets/img/reviews/ramoqa/avatar-2.webp?v=3" alt="Marco Rinaldi" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"><div class="author">Marco Rinaldi, 56 anni</div></div>
         </div>
       </div>
       <div class="testimonial">
@@ -624,7 +631,7 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
           <div class="stars">★★★★★</div>
           <h4>La legna per il camino, senza benzina</h4>
           <p>«Con questo freddo accendiamo il camino ogni sera e i rami caduti li taglio a pezzi per la legna. Quando la prima batteria finisce metto la seconda e continuo, intanto l'altra si ricarica. Anche il tronco del vecchio pruno l'ho ridotto in ciocchi, senza benzina.»</p>
-          <div class="author-row"><img class="avatar" src="/assets/img/reviews/ramoqa/avatar-3.webp?v=1" alt="Roberto Gallo" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"><div class="author">Roberto Gallo, 55 anni</div></div>
+          <div class="author-row"><img class="avatar" src="/assets/img/reviews/ramoqa/avatar-3.webp?v=3" alt="Roberto Gallo" loading="lazy" onerror="this.onerror=null;this.src='/assets/img/placeholder.svg'"><div class="author">Roberto Gallo, 55 anni</div></div>
         </div>
       </div>
     </div>
@@ -722,6 +729,15 @@ body.ramoqa-landing .faq-item.open .faq-a{ max-height:600px; }
 </footer>
 
 <script>
+(function(){
+  var end=Date.now()+15*60*1000;
+  function tick(){var d=Math.max(0,end-Date.now());
+    document.getElementById('cd-h').textContent=String(Math.floor(d/3600000)).padStart(2,'0');
+    document.getElementById('cd-m').textContent=String(Math.floor(d%3600000/60000)).padStart(2,'0');
+    document.getElementById('cd-s').textContent=String(Math.floor(d%60000/1000)).padStart(2,'0');
+    if(d>0)setTimeout(tick,1000);}
+  tick();
+})();
 document.querySelectorAll('.faq-item').forEach(function(item){
   item.querySelector('.faq-q').addEventListener('click', function(){
     const isOpen = item.classList.contains('open');
