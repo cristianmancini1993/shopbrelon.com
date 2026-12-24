@@ -1,0 +1,36 @@
+/* Klevix™ — hero typography (mobile only). Desktop unchanged. */
+@media (max-width: 959px) {
+  body.klevix-landing section.hero.wrap .hero-copy .choose-title {
+    font-size: 27px !important;
+    line-height: 1.28;
+  }
+  body.klevix-landing section.hero.wrap .hero-copy .hero-lead,
+  body.klevix-landing section.hero.wrap .hero-copy .hero-lead strong,
+  body.klevix-landing section.hero.wrap .hero-copy .hero-desc,
+  body.klevix-landing section.hero.wrap .hero-copy .hero-desc strong,
+  body.klevix-landing section.hero.wrap .hero-copy .hero-kit,
+  body.klevix-landing section.hero.wrap .hero-copy .hero-kit span {
+    font-size: 16px !important;
+    line-height: 1.45;
+  }
+
+  /* ~8px inset from viewport — align photo / card widths on mobile */
+  body.klevix-landing section.hero.wrap .hero-image,
+  body.klevix-landing section.why-block.wrap .why-img,
+  body.klevix-landing section.kit-section.wrap .kit-box,
+  body.klevix-landing section.compare.wrap > table,
+  body.klevix-landing section.testimonials .testimonial {
+    width: calc(100% + 16px);
+    max-width: calc(100vw - 16px);
+    margin-left: -8px;
+    margin-right: -8px;
+    box-sizing: border-box;
+  }
+
+  body.klevix-landing section.testimonials .testimonial .t-photo {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
