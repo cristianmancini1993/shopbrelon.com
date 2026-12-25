@@ -29,9 +29,10 @@
 .hero-image .bf-burst span{font-size:18px}.hero-image .bf-burst small{font-size:7.2px}
 @media(max-width:359px){.hero-image .bf-burst span{font-size:15.5px}.hero-image .bf-burst small{font-size:6.4px}}
 @media(min-width:768px){.hero-image .bf-burst span{font-size:26px}.hero-image .bf-burst small{font-size:9px}}
-/* Caldira: video rotondi nei blocchi 01-03 */
-.why-block .why-img{border-radius:50%}
-.why-block .why-img video{object-fit:cover;border-radius:50%;pointer-events:none}
+/* Caldira: video rotondi nei blocchi 01-03 e sopra il confronto */
+.why-block .why-img,.compare-video .why-img{border-radius:50%}
+.compare-video{padding-top:24px}.compare-video .why-img{max-width:520px;margin:0 auto}
+.why-block .why-img video,.compare-video .why-img video{object-fit:cover;border-radius:50%;pointer-events:none}
 </style>
 <link as="image" fetchpriority="high" href="/assets/img/products/caldira/hero.webp?v=2" rel="preload">
 <script>
@@ -180,6 +181,10 @@ window.SITE_CONFIG = {
 <div class="wrap section-cta">
   <a href="#order-form" class="cta-btn">SÌ, VOGLIO CALDIRA™ →</a>
   <p class="form-note">🔒 Senza pagamento anticipato · Paghi solo alla consegna</p>
+</div>
+
+<div class="wrap compare-video">
+  <div class="why-img"><video class="why-video" data-slot="confronto" src="/assets/video/caldira/confronto.mp4?v=1" poster="/assets/img/products/caldira/confronto-poster.webp?v=1" width="720" height="720" autoplay muted loop playsinline preload="metadata" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" aria-label="Stendino tradizionale e Caldira™ a confronto"></video></div>
 </div>
 
 <section class="compare wrap">
