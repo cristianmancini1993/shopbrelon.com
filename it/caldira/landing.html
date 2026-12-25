@@ -1,6 +1,25 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BRP4RBS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18369062499"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18460426465"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18369062499');
+  gtag('config', 'AW-18460426465');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Caldira™ — Armadio asciugabiancheria portatile, 900 W | −60%</title>
@@ -41,16 +60,23 @@ window.SITE_CONFIG = {
   CURRENCY: 'EUR',
   PRICE: 79,
   OFFER_NAME: 'Caldira IT',
-  LP_ID: 'it-caldira-v6',
+  LP_ID: 'it-caldira-1897',
+  CONVERSION_VALUE: 18,
+  GOOGLE_TAG_ID: 'AW-18369062499',
+  GOOGLE_ADS_CONVERSION_ID: 'AW-18369062499',
+  FORM_ENDPOINT: 'https://offers.adricenetwork.com/forms/html/',
+  THANK_YOU_URL: '/it/caldira/thank-you.html',
+  SUBMITTING_LABEL: 'Invio in corso...',
   COOKIE_TEXT: 'Usiamo cookie tecnici e di terze parti per migliorare la tua esperienza e per analisi.',
   COOKIE_ACCEPT: 'Accetta',
   COOKIE_LEARN: 'Scopri di più'
 };
 </script>
-<!-- ANTEPRIMA: senza tag di tracciamento; modulo senza dati offerta -->
+<script src="/assets/js/tracking.js" defer></script>
 <script src="/assets/js/main.js" defer></script>
 </head>
 <body class="klevix-landing">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BRP4RBS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="bfx"><div class="bf-led-bar" aria-hidden="true"><div class="bf-led-tr"><span class="bf-led-i bf-y">−60%</span><span class="bf-led-i">+ SPEDIZIONE GRATUITA</span><span class="bf-led-s">✦</span><span class="bf-led-i">OFFERTA INVERNO</span><span class="bf-led-s">✦</span><span class="bf-led-i">PAGAMENTO ALLA CONSEGNA</span><span class="bf-led-s">✦</span><span class="bf-led-i">BUTTA VIA LO STENDINO</span><span class="bf-led-s">✦</span><span class="bf-led-i bf-y">−60%</span><span class="bf-led-i">+ SPEDIZIONE GRATUITA</span><span class="bf-led-s">✦</span><span class="bf-led-i">OFFERTA INVERNO</span><span class="bf-led-s">✦</span><span class="bf-led-i">PAGAMENTO ALLA CONSEGNA</span><span class="bf-led-s">✦</span><span class="bf-led-i">BUTTA VIA LO STENDINO</span><span class="bf-led-s">✦</span><span class="bf-led-i bf-y">−60%</span><span class="bf-led-i">+ SPEDIZIONE GRATUITA</span><span class="bf-led-s">✦</span><span class="bf-led-i">OFFERTA INVERNO</span><span class="bf-led-s">✦</span><span class="bf-led-i">PAGAMENTO ALLA CONSEGNA</span><span class="bf-led-s">✦</span><span class="bf-led-i">BUTTA VIA LO STENDINO</span><span class="bf-led-s">✦</span><span class="bf-led-i bf-y">−60%</span><span class="bf-led-i">+ SPEDIZIONE GRATUITA</span><span class="bf-led-s">✦</span><span class="bf-led-i">OFFERTA INVERNO</span><span class="bf-led-s">✦</span><span class="bf-led-i">PAGAMENTO ALLA CONSEGNA</span><span class="bf-led-s">✦</span><span class="bf-led-i">BUTTA VIA LO STENDINO</span><span class="bf-led-s">✦</span></div></div></div>
 
@@ -115,7 +141,13 @@ window.SITE_CONFIG = {
     <div class="order-card">
       <h2>Completa l'ordine — Caldira™ a 79 €</h2>
       <p>Inserisci nome, telefono e indirizzo: ti contatteremo per confermare i dettagli.</p>
-      <form class="tm-order-form order-form cod-form" novalidate onsubmit="return false">
+      <form class="tm-order-form order-form cod-form" action="https://offers.adricenetwork.com/forms/html/" method="post" onsubmit="return false">
+        <input name="uid" type="hidden" value="019e5073-c6e8-761d-ba43-d95167a20c29">
+        <input name="offer" type="hidden" value="1897">
+        <input name="lp" type="hidden" value="1917">
+        <input name="thankyoupage" type="hidden" value="https://shopbrelon.com/it/caldira/thank-you.html">
+        <input name="webhook" type="hidden" value="https://hook.eu2.make.com/29n9stx78rwzjmlfx63vuobz7g1b6cxv">
+        <input name="_key" type="hidden" value="bb3c18e7cd3e2769cb24da426e03c29523254e0a">
         <div class="cod-form__field">
           <label class="cod-form__label" for="name">Nome e cognome*</label>
           <input id="name" class="cod-form__input" type="text" name="name" autocomplete="name" placeholder="Mario Rossi" required minlength="3">
@@ -123,12 +155,12 @@ window.SITE_CONFIG = {
         </div>
         <div class="cod-form__field">
           <label class="cod-form__label" for="tel">Numero di telefono*</label>
-          <input id="tel" class="cod-form__input" type="tel" name="phone" autocomplete="tel" placeholder="+39 312 345 6789" required>
+          <input id="tel" class="cod-form__input" type="tel" name="tel" autocomplete="tel" placeholder="+39 312 345 6789" required>
           <span class="cod-form__error">Inserisci un numero di telefono valido</span>
         </div>
         <div class="cod-form__field">
           <label class="cod-form__label" for="street-address">Indirizzo di consegna*</label>
-          <input id="street-address" class="cod-form__input" type="text" name="address" autocomplete="street-address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required minlength="10">
+          <input id="street-address" class="cod-form__input" type="text" name="street-address" autocomplete="street-address" placeholder="Via Roma 45, Interno 12, 00100 Roma" required minlength="10">
           <span class="cod-form__error">Inserisci un indirizzo di consegna completo</span>
         </div>
         <div class="order-form__submit">
