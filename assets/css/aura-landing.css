@@ -1,0 +1,198 @@
+/* Template 7 — "Clean Offer". Prefix co- : non interferisce con altri CSS. */
+:root{--co-ink:#10243b;--co-text:#41505f;--co-cta:#d64a06;--co-cta-d:#b23c03;--co-green:#0b6b45;--co-red:#c8243a;--co-tint:#f7f3ec;--co-line:#e4ddd1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body.co{margin:0;font-family:Figtree,Arial,sans-serif;font-size:19px;line-height:1.55;color:var(--co-text);background:#fff}
+:where(.co) :where(h1,h2,h3,p,ul,ol,dl,dd,figure){margin:0;padding:0}
+.co img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.co [hidden]{display:none!important}
+.co strong{color:var(--co-ink)}
+.co mark{background:none;color:var(--co-cta-d)}
+.co-wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.co-narrow{max-width:740px}
+.co-sec{padding:52px 0}
+.co-tint{background:var(--co-tint)}
+.co h1,.co h2,.co h3{color:var(--co-ink);line-height:1.18;text-wrap:balance}
+.co h1{font-size:28px;font-weight:900;letter-spacing:-.02em}
+.co h2{font-size:29px;font-weight:900;letter-spacing:-.015em}
+.co h3{font-size:22px;font-weight:800}
+.co-head{max-width:760px;margin:0 auto 26px;text-align:center}
+.co-head p{margin-top:12px}
+.co :focus-visible{outline:3px solid #1d6fd8;outline-offset:3px}
+/* bara sus, nefixata (ref. 3) */
+.co-top{background:var(--co-green);color:#fff;text-align:center;padding:9px 8px;line-height:1.35}
+.co-top b{display:block;font-size:20px;font-weight:900}
+.co-top span{display:block;font-size:18px;font-weight:600}
+/* hero (ref. 2) */
+.co-hero{background:linear-gradient(#fff,var(--co-tint));padding:24px 0 34px}
+.co-hero__g{display:grid;gap:18px;text-align:center}
+.co-pill{display:inline-block;background:var(--co-ink);color:#fff;border-radius:99px;padding:7px 20px;font-size:19px;font-weight:900;letter-spacing:.06em;margin-bottom:14px}
+.co-lead{margin-top:12px}
+.co-pic{position:relative;border-radius:20px;overflow:hidden;background:#fff}
+.co-badge{position:absolute;top:14px;left:14px;z-index:1;background:var(--co-red);color:#fff;font-size:24px;font-weight:900;border-radius:99px;padding:6px 16px}
+/* pretul initial in stanga, redus exact in centru, economia in dreapta */
+.co-price{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.co-price b{font-size:52px;line-height:1;font-weight:900;color:var(--co-ink);letter-spacing:-.03em}
+.co-price s{justify-self:end;font-size:25px;color:#66717d}
+.co-price em{justify-self:start;text-align:center;line-height:1.2;font-size:16px;font-style:normal;font-weight:800;color:#a3152a;background:#fde8eb;border-radius:99px;padding:6px 14px;white-space:nowrap}
+.co-cta{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:64px;margin-top:16px;padding:12px 18px;border:0;border-radius:16px;background:var(--co-cta);color:#fff;font:900 21px/1.2 Figtree,Arial,sans-serif;text-align:center;text-wrap:balance;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(214,74,6,.28)}
+.co-cta:hover{background:var(--co-cta-d)}
+.co-cta small{font-size:18px;font-weight:600;margin-top:3px}
+.co-safe{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin-top:14px!important;font-size:18px;font-weight:700;color:var(--co-ink)}
+.co-ctaw{max-width:520px;margin:30px auto 0}
+.co-ok{list-style:none;text-align:left;margin-top:20px!important}
+.co-ok li{position:relative;padding:9px 0 9px 36px;color:var(--co-ink);font-weight:600}
+.co-ok li::before{content:"✓";position:absolute;left:0;top:10px;width:25px;height:25px;border-radius:50%;background:var(--co-green);color:#fff;font-size:15px;font-weight:900;line-height:25px;text-align:center}
+/* cifre (ref. 2) */
+.co-stats{background:var(--co-ink);color:#dbe3ec;padding:8px 0 16px}
+.co-stats dl{display:grid;grid-template-columns:1fr 1fr}
+.co-stats dl div{padding:20px 8px;text-align:center;border-bottom:1px solid #2d4259}
+.co-stats dl div:nth-child(odd){border-right:1px solid #2d4259}
+.co-stats dt{font-size:31px;line-height:1.1;font-weight:900;color:#ffb877}
+.co-stats dd{margin-top:6px;font-size:18px;line-height:1.35}
+.co-stats p{margin-top:12px;text-align:center;font-size:16px;color:#b4c0cd}
+/* problema (ref. 1 + 2) */
+.co-bad{list-style:none;display:grid;gap:12px}
+.co-bad li{position:relative;border:1px solid var(--co-line);border-radius:14px;padding:15px 16px 15px 50px;color:var(--co-ink);font-weight:700}
+.co-bad li::before{content:"✕";position:absolute;left:18px;color:var(--co-red);font-weight:900}
+.co-turn{margin-top:24px!important;text-align:center;font-size:23px;line-height:1.3;font-weight:900;color:var(--co-ink)}
+/* 3 beneficii cu poza (ref. 2 + 3) */
+.co-bens{display:grid;gap:34px}
+.co-ben{display:grid;gap:16px;align-content:start}
+.co-ben i{font-style:normal}
+.co-ben h3 mark{display:block}
+.co-ben p{margin-top:8px}
+/* formular (ref. 1) */
+.co-formsec{background:var(--co-green);scroll-margin-top:0}
+.co-form{max-width:560px;margin:0 auto;background:#fff;border:4px solid #ffb877;border-radius:22px;padding:0 16px 24px;overflow:hidden}
+/* urgenta in formular */
+.co-alert{margin:0 -16px 22px!important;padding:13px 10px;background:var(--co-red);color:#fff;text-align:center;line-height:1.25}
+.co-alert b{display:block;font-size:24px;font-weight:900}
+.co-alert span{display:block;margin-top:3px;font-size:18px;font-weight:700}
+.co-stock{margin-top:16px;border:2px dashed var(--co-red);border-radius:12px;padding:10px;text-align:center;font-size:21px;font-weight:900;color:#a3152a}
+.co-push{list-style:none;margin-top:18px!important;background:#fff4d6;border-radius:14px;padding:6px 14px!important;color:var(--co-ink);line-height:1.4}
+.co-push li{display:flex;gap:10px;padding:9px 0}
+.co-push li+li{border-top:1px solid #ecd99c}
+.co-push b{font-weight:900}
+.co-push [data-eta]{color:#a3152a}
+.co-last{margin-top:14px!important;text-align:center;color:var(--co-ink);line-height:1.4}
+.co-pulse{animation:co-pulse 1.8s ease-in-out infinite}
+@keyframes co-pulse{50%{transform:scale(1.025);box-shadow:0 12px 30px rgba(214,74,6,.5)}}
+.co-form h2,.co-form__s{text-align:center}
+.co-form__s{margin:10px 0 16px!important}
+.co-form label{display:block;margin:15px 0 6px;font-weight:800;color:var(--co-ink)}
+.co-form input{width:100%;min-height:56px;padding:12px 14px;border:2px solid #aeb8c2;border-radius:12px;background:#fff;color:var(--co-ink);font:400 18px Figtree,Arial,sans-serif}
+.co-form input::placeholder{color:#66717d}
+.co-form input[aria-invalid=true]{border-color:var(--co-red)}
+.co-err{margin-top:5px!important;font-size:18px;font-weight:700;color:#a3152a}
+.co-msg{margin-top:14px!important;padding:14px;border-radius:12px;background:#fff4d6;color:#5a4300;font-weight:600}
+/* 3 garantii cu insigne */
+.co-chips{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:22px -16px -24px!important;padding:20px 6px!important;background:linear-gradient(#fff4d6,#ffe3b0)}
+.co-chips li{padding:0 4px;text-align:center;font-size:17px;line-height:1.25;font-weight:600;color:var(--co-ink)}
+.co-chips li+li{border-left:1px solid #e6c98a}
+.co-chips i{display:block;width:62px;height:62px;margin:0 auto 9px;border-radius:50%;background:#fff;border:3px solid var(--co-green);box-shadow:0 5px 12px rgba(16,36,59,.16);font-size:30px;line-height:56px;font-style:normal}
+.co-chips b{display:block;font-size:19px;font-weight:900}
+/* pasi (ref. 2) */
+.co-two{display:grid;gap:24px;align-items:center}
+.co-two h2+p{margin-top:12px}
+.co-steps{list-style:none;counter-reset:s;display:grid;gap:12px;margin-top:20px!important}
+.co-steps li{counter-increment:s;position:relative;border:1px solid var(--co-line);border-radius:16px;padding:16px 16px 16px 70px;min-height:74px}
+.co-steps li::before{content:counter(s);position:absolute;left:16px;top:17px;width:40px;height:40px;border-radius:50%;background:var(--co-cta);color:#fff;font-weight:900;line-height:40px;text-align:center}
+.co-steps strong{display:block;font-size:20px}
+/* camere (ref. 2) */
+.co-rooms{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 -10px}
+.co-rooms figure{position:relative;border-radius:16px;overflow:hidden}
+.co-rooms figcaption{position:absolute;left:8px;bottom:8px;background:#fff;color:var(--co-ink);border-radius:99px;padding:3px 14px;font-size:18px;font-weight:800}
+/* comparatie (ref. 1) */
+.co-cmp{width:100%;background:#fff;max-width:820px;margin:0 auto;table-layout:fixed;border-collapse:separate;border-spacing:0;border:2px solid var(--co-green);border-radius:18px;overflow:hidden;font-size:17px;line-height:1.35}
+.co-cmp th,.co-cmp td{padding:15px 9px;text-align:left;border-bottom:1px solid var(--co-line)}
+.co-cmp tbody tr:last-child>*{border-bottom:0}
+.co-cmp thead>tr>*{background:var(--co-ink);color:#fff;font-weight:800;border:0}
+.co-cmp thead td{width:29%}
+.co-cmp thead th:last-child{background:var(--co-green)}
+.co-cmp tbody th{color:var(--co-ink);font-weight:800}
+.co-no::before{content:"✕ ";color:var(--co-red);font-weight:900}
+.co-yes::before{content:"✓ ";color:var(--co-green);font-weight:900}
+.co-cmp .co-yes{background:#eaf6f0;color:var(--co-ink);font-weight:800}
+.co-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+/* recenzii */
+.co-revs{display:grid;gap:14px}
+.co-rev{display:flex;flex-direction:column;border:1px solid var(--co-line);border-radius:18px;padding:20px 18px;background:#fff;box-shadow:0 8px 22px rgba(16,36,59,.07)}
+.co-stars{color:#e08a00;font-size:24px;line-height:1;letter-spacing:2px}
+.co-rev__t{margin:12px 0 16px!important;color:var(--co-ink)}
+.co-who{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--co-line)}
+.co-who i{flex:none;width:44px;height:44px;border-radius:50%;background:#e9c99b;color:var(--co-ink);font-style:normal;font-weight:900;line-height:44px;text-align:center}
+.co-who strong{display:block;line-height:1.25}
+.co-who span{font-size:18px;font-weight:600}
+/* oferta (ref. 2) */
+.co-offer{position:relative;max-width:560px;margin:34px auto 0;border:3px solid var(--co-cta);border-radius:24px;padding:26px 14px 18px;background:#fff}
+.co-offer__t{position:absolute;z-index:1;top:-20px;left:50%;transform:translateX(-50%);background:var(--co-red);color:#fff;font-weight:900;border-radius:99px;padding:6px 20px;white-space:nowrap}
+.co-offer__b{padding-top:18px;text-align:center}
+.co-offer .co-price{margin-top:12px}
+.co-zero{display:flex;justify-content:space-between;align-items:center;margin-top:14px!important;background:var(--co-green);color:#fff;border-radius:14px;padding:10px 18px;font-size:20px;font-weight:800}
+.co-zero b{font-size:32px;line-height:1.1;font-weight:900}
+.co-after{max-width:560px;margin:18px auto 0;border:1px solid var(--co-line);border-radius:18px;padding:20px 18px}
+.co-after h3{text-align:center}
+.co-after ol{list-style:none;counter-reset:a;margin-top:14px}
+.co-after li{counter-increment:a;position:relative;padding:8px 0 8px 46px;color:var(--co-ink);font-weight:600}
+.co-after li::before{content:counter(a);position:absolute;left:0;top:7px;width:30px;height:30px;border-radius:50%;background:var(--co-ink);color:#fff;font-size:16px;font-weight:900;line-height:30px;text-align:center}
+/* FAQ */
+.co-faq details{border:1px solid var(--co-line);border-radius:14px;margin-bottom:12px}
+.co-faq summary{display:flex;justify-content:space-between;gap:12px;padding:17px 18px;list-style:none;cursor:pointer;color:var(--co-ink);font-weight:800}
+.co-faq summary::-webkit-details-marker{display:none}
+.co-faq summary::after{content:"+";font-size:26px;line-height:1.05;color:var(--co-cta-d)}
+.co-faq details[open] summary::after{content:"–"}
+.co-faq details p{padding:0 18px 18px}
+/* footer + buton fix cu pret (ref. 2 + 3) */
+.co-foot{background:#0b1a2b;color:#cdd6e0;font-size:17px;padding:36px 0 118px}
+.co-foot a,.co-foot strong{color:#fff}
+.co-foot__g{display:grid;gap:22px}
+.co-foot ul{list-style:none}.co-foot li{margin:8px 0}
+.co-copy{margin-top:22px!important}
+.co-fine{margin-top:12px!important;font-size:11px;line-height:1.45;color:#93a0b5}
+.co-stick{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:14px;background:#fff;box-shadow:0 -6px 20px rgba(16,36,59,.16);padding:9px 14px calc(9px + env(safe-area-inset-bottom));transition:transform .2s}
+.co-stick p{display:flex;align-items:center;gap:7px;line-height:1.1}
+.co-stick s{white-space:nowrap;font-size:16px;color:#66717d}
+.co-stick b{font-size:27px;font-weight:900;color:var(--co-ink);white-space:nowrap}
+.co-stick .co-cta{margin:0;min-height:54px;flex:1}
+.co-stick.is-off{transform:translateY(120%);visibility:hidden}
+/* telefon: imaginile mai late decat textul, 8px lateral */
+@media(max-width:767px){.co-price{display:flex;justify-content:center;gap:8px}.co-price b{font-size:46px}.co-price s{font-size:22px}.co-price em{padding:6px 8px}}
+@media(max-width:350px){.co-chips li{font-size:16px;padding:0 2px}.co-chips b{font-size:17px}.co-price{gap:5px;margin-left:-8px;margin-right:-8px}.co-price b{font-size:40px}.co-price s{font-size:20px}}
+@media(max-width:767px){.co-hero__p,.co-ben .co-pic,.co-two>.co-pic,.co-duo{margin-left:-10px;margin-right:-10px}}
+@media(min-width:768px){
+ .co-top b,.co-top span{display:inline;font-size:19px}
+ .co-top span::before{content:" · "}
+ .co-sec{padding:76px 0}
+ .co h2{font-size:40px}
+ .co-stats dl{grid-template-columns:repeat(4,1fr)}
+ .co-stats dl div{border-bottom:0;border-right:1px solid #2d4259}
+ .co-stats dl div:last-child{border-right:0}
+ .co-bad{grid-template-columns:1fr 1fr}
+ .co-bens{grid-template-columns:repeat(3,1fr);gap:26px}
+ .co-form{padding:0 32px 32px}
+ .co-alert{margin:0 -32px 28px!important}
+ .co-chips{margin:26px -32px -32px!important;padding:24px 20px!important}
+ .co-alert b{font-size:31px}
+ .co-rooms{grid-template-columns:repeat(4,1fr);gap:16px;margin:0}
+ .co-cmp{font-size:20px}.co-cmp th,.co-cmp td{padding:18px 24px}
+ .co-revs{grid-template-columns:repeat(3,1fr)}
+ .co-foot__g{grid-template-columns:2fr 1fr 1.4fr}
+}
+@media(min-width:960px){
+ .co-hero{padding:48px 0 60px}
+ .co-hero__g{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:20px 48px;text-align:left}
+ .co-hero__p{grid-column:1;grid-row:1/3;align-self:start}
+ .co-hero__h{grid-column:2;grid-row:1}
+ .co-hero__b{grid-column:2;grid-row:2}
+ .co h1{font-size:38px}
+ .co-two{grid-template-columns:1fr 1fr;gap:52px}
+ .co-two--r>.co-duo{order:2}
+ .co-offer{max-width:940px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:34px 30px 30px}
+ .co-offer__b{padding-top:0}
+ .co-after{max-width:940px}
+ .co-after ol{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}
+ .co-foot{padding-bottom:40px}
+ .co-stick{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.co-stick{transition:none}.co-pulse{animation:none}}
