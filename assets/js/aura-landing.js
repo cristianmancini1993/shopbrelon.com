@@ -11,7 +11,7 @@
       var first = null;
       f.querySelectorAll('input[data-err]').forEach(function (i) {
         var v = i.value.trim();
-        var ok = i.name === 'tel' ? v.replace(/\D/g, '').length >= 9 : v.length >= +i.dataset.min;
+        var ok = i.name === 'tel' ? v.replace(/\D/g, '').length >= (+i.dataset.min || 9) : v.length >= +i.dataset.min;
         i.setAttribute('aria-invalid', ok ? 'false' : 'true');
         var m = document.getElementById(i.id + '-e');
         m.textContent = ok ? '' : i.dataset.err; m.hidden = ok;
